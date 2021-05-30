@@ -1,0 +1,1 @@
+### Copyright © SoftEthica 2019-2021.
