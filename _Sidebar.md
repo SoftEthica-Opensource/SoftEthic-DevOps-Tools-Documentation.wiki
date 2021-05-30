@@ -1,4 +1,4 @@
-Membership(membership is free):
+Membership:
 - [Registration](registration)
 - [Login](login)
 
@@ -8,8 +8,8 @@ Organization setup and configuration
 - Teams management
   - [Add User to a Team](Add-User-to-a-Team)
   - [Manage Team permissions](Manage-Team-permissions)
-- [Device Registration](device registration)
-- [Tags and Clusters](tags and clusters) (Easy way to organize Device as Groups to run Commands and Scripts on the Set of devices)
+- [Device Registration](Device-Registration)
+- [Tags and Clusters](tags and clusters)
 
 Device management (Enabling device health Management and Monitoring)
 - Device Setup and settings
