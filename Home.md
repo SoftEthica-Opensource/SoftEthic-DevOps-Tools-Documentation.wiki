@@ -1,4 +1,4 @@
-![](https://softethic.com/img/platform.png)
+![](https://softethic.com/img/platform3d.png)
 
 ## Welcome to the SoftEthic DevOps Tools Documentation wiki!
 
