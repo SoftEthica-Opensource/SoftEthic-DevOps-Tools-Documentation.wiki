@@ -13,8 +13,8 @@ Organization setup and configuration
 
 Device management
 - Device Setup and settings
-  - [Edit device](Edit device)
-  - [Setup Passwords](Setup Passwords) (Password manager)
+  - [Edit device](Edit-device)
+  - [Setup Passwords](Setup-Passwords)
   - Agent Software management
     - [Download agent](Download agent)
     - [Install agent on the device](Install agent on the device)
