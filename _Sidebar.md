@@ -1,7 +1,3 @@
-Welcome to the SoftEthic-DevOps-Tools-Documentation wiki!
-
-Here goes the set of sections and pages that will be added to SEDOT Knowledge base site. So our users won't be lost or upset :laughing: 
-
 Membership(membership is free):
 - [Registration](registration)
 - [Login](login)
