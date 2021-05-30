@@ -7,7 +7,7 @@ Organization setup and configuration
 - [Invite User to the organization](Invite-User-to-the-Organization)
 - Teams management
   - [Add User to a Team](Add-User-to-a-Team)
-  - [Manage Team permissions](manage team permissions)
+  - [Manage Team permissions](Manage-Team-permissions)
 - [Device Registration](device registration)
 - [Tags and Clusters](tags and clusters) (Easy way to organize Device as Groups to run Commands and Scripts on the Set of devices)
 
