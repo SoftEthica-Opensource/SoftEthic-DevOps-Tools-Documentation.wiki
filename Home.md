@@ -13,7 +13,7 @@ It is MSP (managed service provider) Platform, based on IBM HyperLedger Blockcha
  
 Simply put: it's the best Blockchain-based solution that provides Data Safety and Infrastructure Reliability for your SMB Systems, Services and Applications.
 
-### Who is it for?
+### You need SoftEthic DOT if:
 
 - You own SMB and your employees are connected and collaborating, so, for sure you'd like to be ensured that their equipment is properly maintained and fully operational.
  
