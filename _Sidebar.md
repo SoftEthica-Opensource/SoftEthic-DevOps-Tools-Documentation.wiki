@@ -1,8 +1,8 @@
-### Membership:
+**Membership:**
 - [Registration](registration)
 - [Login](login)
 
-### Organization setup and configuration
+**Organization setup and configuration**
 - [Register the Organization](Register-the-Organization):
 - [Invite User to the organization](Invite-User-to-the-Organization)
 - Teams management
@@ -11,7 +11,7 @@
 - [Device Registration](Device-Registration)
 - [Tags and Clusters](Tags-and-Clusters)
 
-### Device management
+**Device management**
 - Device Setup and settings
   - [Edit device](Edit-device)
   - [Setup Passwords](Setup-Passwords)
@@ -31,10 +31,10 @@
     - [Check DevOps Latest activity](Check-DevOps-Latest-activity)
     - [Check Device Traces and Logs](Check-Device-Traces-and-Logs)
 
-### Password and credential management paradigm
+**Password and credential management paradigm**
 - [Services, accesses and passwords](Services,-accesses-and-passwords)
 - [Password alias usage to run commands and scripts in secure way](Password-alias-usage-to-run-commands-and-scripts-in-secure-way)
 
-### DevOps activity audit
+**DevOps activity audit**
 - [Benefits of blockchain implementation](Benefits-of-blockchain-implementation)
 - [Blockchain Explorer software for activity audit](Blockchain-Explorer-software-for-activity-audit)
