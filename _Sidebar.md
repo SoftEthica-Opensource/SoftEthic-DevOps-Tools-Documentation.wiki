@@ -20,8 +20,8 @@ Device management
     - [Install agent on the device](Install-agent-on-the-device)
   - [Remove Device Agent Software and Delete Device](Remove-Device-Agent-Software-and-Delete-Device)
 - Device Management and Monitoring
-  - [Add tags to Device](Add tags to Device)
-  - [Device Health paradigm](Device Health paradigm)
+  - [Add tags to Device](Add-tags-to-Device)
+  - [Device Health paradigm](Device-Health-paradigm)
   - Scripts and commands
     - Run script on Device
       - [Default Monitoring Scripts](Default Monitoring Scripts)
