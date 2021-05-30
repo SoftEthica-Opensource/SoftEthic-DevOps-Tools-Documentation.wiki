@@ -4,9 +4,9 @@ Membership(membership is free):
 
 Organization setup and configuration
 - [Register the Organization](Register-the-Organization):
-- [Invite User to the organization](invite user to the organization)
+- [Invite User to the organization](Invite-User-to-the-Organization)
 - Teams management (Team is a way to control users’ accesses & permissions)
-  - [Add User to Team](add user to team)
+  - [Add User to a Team](add user to team)
   - [Manage Team permissions](manage team permissions)
 - [Device Registration](device registration)
 - [Tags and Clusters](tags and clusters) (Easy way to organize Device as Groups to run Commands and Scripts on the Set of devices)
