@@ -9,9 +9,9 @@ Organization setup and configuration
   - [Add User to a Team](Add-User-to-a-Team)
   - [Manage Team permissions](Manage-Team-permissions)
 - [Device Registration](Device-Registration)
-- [Tags and Clusters](tags and clusters)
+- [Tags and Clusters](Tags-and-Clusters)
 
-Device management (Enabling device health Management and Monitoring)
+Device management
 - Device Setup and settings
   - [Edit device](Edit device)
   - [Setup Passwords](Setup Passwords) (Password manager)
