@@ -24,14 +24,14 @@ Device management
   - [Device Health paradigm](Device-Health-paradigm)
   - Scripts and commands
     - Run script on Device
-      - [Default Monitoring Scripts](Default Monitoring Scripts)
-      - [User Scripts and Commands](User Scripts and Commands)
-      - [Schedule Scripts and Command recurrent execution](Schedule Scripts and Command recurrent execution)
-    - [Run command in web-terminal](Run command in web-terminal)
-    - [Check DevOps Latest activity](Check DevOps Latest activity)
-    - [Check Device Traces and Logs](Check Device Traces and Logs)
+      - [Default Monitoring Scripts](Default-Monitoring-Scripts)
+      - [User Scripts and Commands](User-Scripts-and-Commands)
+      - [Schedule Scripts and Command recurrent execution](Schedule-Scripts-and-Command-recurrent-execution)
+    - [Run command in web-terminal](Run-command-in-web-terminal)
+    - [Check DevOps Latest activity](Check-DevOps-Latest-activity)
+    - [Check Device Traces and Logs](Check-Device-Traces-and-Logs)
 
-Password and credential management paradigm (to keep credentials & passwords safe)
+Password and credential management paradigm
 - [Services, accesses and passwords](Services, accesses and passwords)
 - [Password alias usage to run commands and scripts in secure way](Password alias usage to run commands and scripts in secure way)
 
