@@ -16,8 +16,8 @@ Device management
   - [Edit device](Edit-device)
   - [Setup Passwords](Setup-Passwords)
   - Agent Software management
-    - [Download agent](Download agent)
-    - [Install agent on the device](Install agent on the device)
+    - [Download agent](Download-agent)
+    - [Install agent on the device](Install-agent-on-the-device)
   - [Remove Device Agent Software and Delete Device](Remove Device Agent Software and Delete Device)
 - Device Management and Monitoring
   - [Add tags to Device](Add tags to Device)
