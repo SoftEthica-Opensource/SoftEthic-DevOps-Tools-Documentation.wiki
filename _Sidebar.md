@@ -32,9 +32,9 @@ Device management
     - [Check Device Traces and Logs](Check-Device-Traces-and-Logs)
 
 Password and credential management paradigm
-- [Services, accesses and passwords](Services, accesses and passwords)
-- [Password alias usage to run commands and scripts in secure way](Password alias usage to run commands and scripts in secure way)
+- [Services, accesses and passwords](Services,-accesses-and-passwords)
+- [Password alias usage to run commands and scripts in secure way](Password-alias-usage-to-run-commands-and-scripts-in-secure-way)
 
 DevOps activity audit
-- [Benefits of blockchain implementation](Benefits of blockchain implementation)
-- [Blockchain Explorer software for activity audit](Blockchain Explorer software for activity audit)
+- [Benefits of blockchain implementation](Benefits-of-blockchain-implementation)
+- [Blockchain Explorer software for activity audit](Blockchain-Explorer-software-for-activity-audit)
