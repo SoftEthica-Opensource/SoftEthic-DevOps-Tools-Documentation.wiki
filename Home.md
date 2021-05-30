@@ -1,42 +1,14 @@
 Welcome to the SoftEthic DevOps Tools Documentation wiki!
 
-### Membership:
-- [Registration](registration)
-- [Login](login)
+SoftEthic DOT is an IT Infrastructure Management Platform for Small & Medium Companies.
+ 
+It is MSP (managed service provider) Platform, based on IBM HyperLedger Blockchain technology, that: 
+ 
+- includes the set of pre-installed management utils and allows custom utils creation as well;
+- provides safe and comfortable management of the entire infrastructure or its grouped parts;
+- grants secure access for hired specialists (with password aliases) and keeps original passwords safe;
+- since it is based on IBM HyperLedger, so stores an immutable history of all actions ever performed in the system, which makes it easy to audit.
+ 
+Simply put: it's the best Blockchain-based solution that provides Data Safety and Infrastructure Reliability for your SMB Systems, Services and Applications.
 
-### Organization setup and configuration
-- [Register the Organization](Register-the-Organization):
-- [Invite User to the organization](Invite-User-to-the-Organization)
-- Teams management
-  - [Add User to a Team](Add-User-to-a-Team)
-  - [Manage Team permissions](Manage-Team-permissions)
-- [Device Registration](Device-Registration)
-- [Tags and Clusters](Tags-and-Clusters)
 
-### Device management
-- Device Setup and settings
-  - [Edit device](Edit-device)
-  - [Setup Passwords](Setup-Passwords)
-  - Agent Software management
-    - [Download agent](Download-agent)
-    - [Install agent on the device](Install-agent-on-the-device)
-  - [Remove Device Agent Software and Delete Device](Remove-Device-Agent-Software-and-Delete-Device)
-- Device Management and Monitoring
-  - [Add tags to Device](Add-tags-to-Device)
-  - [Device Health paradigm](Device-Health-paradigm)
-  - Scripts and commands
-    - Run script on Device
-      - [Default Monitoring Scripts](Default-Monitoring-Scripts)
-      - [User Scripts and Commands](User-Scripts-and-Commands)
-      - [Schedule Scripts and Command recurrent execution](Schedule-Scripts-and-Command-recurrent-execution)
-    - [Run command in web-terminal](Run-command-in-web-terminal)
-    - [Check DevOps Latest activity](Check-DevOps-Latest-activity)
-    - [Check Device Traces and Logs](Check-Device-Traces-and-Logs)
-
-### Password and credential management paradigm
-- [Services, accesses and passwords](Services,-accesses-and-passwords)
-- [Password alias usage to run commands and scripts in secure way](Password-alias-usage-to-run-commands-and-scripts-in-secure-way)
-
-### DevOps activity audit
-- [Benefits of blockchain implementation](Benefits-of-blockchain-implementation)
-- [Blockchain Explorer software for activity audit](Blockchain-Explorer-software-for-activity-audit)
