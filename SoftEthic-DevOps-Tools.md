@@ -1,4 +1,4 @@
-Welcome to the SoftEthic-DevOps-Tools-Documentation wiki!
+Welcome to the SoftEthic DevOps Tools Documentation wiki!
 
 ### Membership:
 - [Registration](registration)
