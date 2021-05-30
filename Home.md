@@ -7,7 +7,7 @@ Membership(membership is free):
 - [Login](login)
 
 Organization setup and configuration
-- [Register the Organization](register the organization):
+- [Register the Organization](Register-the-Organization):
   - [Blockchain paradigm and Hyperledger options](public documentation/organization setup and configuration/register the organization/blockchain paradigm and hyperledger options) ← need more info
   - [Payment plans](public documentation/organization setup and configuration/register the organization/payment plans) <- will be done after al partsl YL - Correct
 - [Invite User to the organization](public documentation/organization setup and configuration/invite user to the organization)
