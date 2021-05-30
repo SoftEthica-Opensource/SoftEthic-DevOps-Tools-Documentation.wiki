@@ -1,3 +1,5 @@
+![](https://softethic.com/img/Logo.svg)
+
 ## Welcome to the SoftEthic DevOps Tools Documentation wiki!
 
 ### What is SoftEthic DOT?
