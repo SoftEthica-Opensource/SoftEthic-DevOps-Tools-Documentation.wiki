@@ -18,7 +18,7 @@ Device management
   - Agent Software management
     - [Download agent](Download-agent)
     - [Install agent on the device](Install-agent-on-the-device)
-  - [Remove Device Agent Software and Delete Device](Remove Device Agent Software and Delete Device)
+  - [Remove Device Agent Software and Delete Device](Remove-Device-Agent-Software-and-Delete-Device)
 - Device Management and Monitoring
   - [Add tags to Device](Add tags to Device)
   - [Device Health paradigm](Device Health paradigm)
