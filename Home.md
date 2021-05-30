@@ -1,6 +1,6 @@
-![](https://softethic.com/img/devices.png)
-
 ## Welcome to the SoftEthic DevOps Tools Documentation wiki!
+
+![](https://softethic.com/img/devices.png)
 
 ### What is SoftEthic DOT?
 
